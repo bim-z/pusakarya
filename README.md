@@ -37,11 +37,17 @@ npm run preview
 Example:
 
 ```txt
-Evening Rain
+Sajak Untuk Negaraku
 
-The rain taps the roof
-like an old friend
-who remembers the way.
+di antara gebalau dan keheningan tak bertuan
+pada yang bernama keheningan semua kan berlabuh
+bangsaku, bangsa dari segala bangsa
+rakyatku siap dengan tombaknya
+siap dengan kapaknya
+bayi-bayi memiliki pisau di mulut
+tapi aku hanya siap dengan puisi
+dengan puisi bulan terguncang
+menetes darah hitam dari luka lama
 ```
 
 4. Commit and push. Redeploy the site.
