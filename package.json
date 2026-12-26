@@ -8,11 +8,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "allo-font": "^1.2.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.6.0"
   },
   "devDependencies": {
+    "@rollup/rollup-android-arm64": "^5.2.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.4.0",
